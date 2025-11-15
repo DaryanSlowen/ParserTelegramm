@@ -1,0 +1,18 @@
+{
+    "bot_token": "",
+    "accounts": [],
+    "filters": {
+        "include": [],
+        "exclude": []
+    },
+    "parse_limit": 5000,
+    "date_filter": null,
+    "proxy": {
+        "enabled": false,
+        "type": "socks5",
+        "host": "",
+        "port": 0,
+        "username": "",
+        "password": ""
+    }
+}
